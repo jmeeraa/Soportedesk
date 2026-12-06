@@ -1,0 +1,3 @@
+# Capturas subidas por los usuarios
+uploads/*
+!uploads/.htaccess
